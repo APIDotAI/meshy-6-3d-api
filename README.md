@@ -2,7 +2,7 @@
 
 Build with the Meshy 6 3D API using APIDot: cURL, Node.js, request variants, pricing, and production notes in one GitHub repo.
 
-[Get API Key](https://apidot.ai/dashboard/api-key) | [API Docs](https://apidot.ai/docs/meshy-6-3d) | [Model Page](https://apidot.ai/models/meshy-6-3d) | [Main Examples](https://github.com/APIDotAI/apidot-examples)
+[Try on APIDot](https://apidot.ai/models/meshy-6-3d) | [Get API Key](https://apidot.ai/dashboard/api-key) | [API Docs](https://apidot.ai/docs/meshy-6-3d) | [Pricing](https://apidot.ai/pricing) | [Main Examples](https://github.com/APIDotAI/apidot-examples)
 
 ## Why this repo exists
 
